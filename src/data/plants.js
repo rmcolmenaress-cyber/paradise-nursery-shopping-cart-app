@@ -1,3 +1,4 @@
+
 export const plantCategories = [
   'Plantas tropicales',
   'Plantas faciles de cuidar',
@@ -5,6 +6,7 @@ export const plantCategories = [
 ];
 
 export const plants = [
+
   {
     id: 'monstera-deliciosa',
     name: 'Monstera deliciosa',
@@ -30,6 +32,31 @@ export const plants = [
     description: 'Flores claras y hojas verdes para dar un toque tranquilo al hogar.'
   },
   {
+    id: 'philodendron',
+    name: 'Philodendron',
+    category: 'Plantas tropicales',
+    price: 27,
+    image: 'https://images.unsplash.com/photo-1790166624450-0fc4c382d18b?auto=format&fit=crop&w=900&q=85',
+    description: 'Planta de hojas verdes grandes que aporta un estilo tropical.'
+  },
+  {
+    id: 'calathea',
+    name: 'Calathea',
+    category: 'Plantas tropicales',
+    price: 25,
+    image: 'https://images.unsplash.com/photo-1777428904692-0ded971bdde5?auto=format&fit=crop&w=900&q=85',
+    description: 'Sus hojas tienen dibujos naturales y colores muy bonitos.'
+  },
+  {
+    id: 'alocasia',
+    name: 'Alocasia',
+    category: 'Plantas tropicales',
+    price: 32,
+    image: 'https://images.unsplash.com/photo-1765261221580-0a80a4c26397?auto=format&fit=crop&w=900&q=85',
+    description: 'Tiene hojas grandes y llamativas que destacan en cualquier espacio.'
+  },
+
+  {
     id: 'sansevieria',
     name: 'Sansevieria',
     category: 'Plantas faciles de cuidar',
@@ -54,6 +81,31 @@ export const plants = [
     description: 'Sus hojas arqueadas quedan muy bien en macetas colgantes.'
   },
   {
+    id: 'bambu-suerte',
+    name: 'Bambu de la suerte',
+    category: 'Plantas faciles de cuidar',
+    price: 15,
+    image: 'https://images.unsplash.com/photo-1524222928538-afb4409a0d70?auto=format&fit=crop&w=900&q=85',
+    description: 'Una planta decorativa que puede crecer en agua.'
+  },
+  {
+    id: 'dracaena',
+    name: 'Dracaena',
+    category: 'Plantas faciles de cuidar',
+    price: 23,
+    image: 'https://images.unsplash.com/photo-1671589817898-f1e1a5ecf45b?auto=format&fit=crop&w=900&q=85',
+    description: 'Tiene hojas verdes y amarillas y necesita cuidados sencillos.'
+  },
+  {
+    id: 'peperomia',
+    name: 'Peperomia',
+    category: 'Plantas faciles de cuidar',
+    price: 19,
+    image: 'https://images.unsplash.com/photo-1668584022504-174fee14a59a?auto=format&fit=crop&w=900&q=85',
+    description: 'Una planta compacta que queda muy bien en espacios pequenos.'
+  },
+
+  {
     id: 'aloe-vera',
     name: 'Aloe vera',
     category: 'Suculentas y cactus',
@@ -74,7 +126,32 @@ export const plants = [
     name: 'Planta jade',
     category: 'Suculentas y cactus',
     price: 17,
-    image: 'https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=900&q=85',
+    image: 'https://images.unsplash.com/photo-1533121287637-2a25efaeac79?auto=format&fit=crop&w=900&q=85',
     description: 'Una suculenta de crecimiento lento y hojas redondeadas.'
+  },
+  {
+    id: 'haworthia',
+    name: 'Haworthia',
+    category: 'Suculentas y cactus',
+    price: 13,
+    image: 'https://images.unsplash.com/photo-1791480727302-647c8c684788?auto=format&fit=crop&w=900&q=85',
+    description: 'Pequena suculenta con hojas verdes y puntos blancos.'
+  },
+  {
+    id: 'cactus',
+    name: 'Cactus',
+    category: 'Suculentas y cactus',
+    price: 11,
+    image: 'https://images.unsplash.com/photo-1527760489274-bc4efca90147?auto=format&fit=crop&w=900&q=85',
+    description: 'Una planta resistente que necesita poca agua.'
+  },
+  {
+    id: 'kalanchoe',
+    name: 'Kalanchoe',
+    category: 'Suculentas y cactus',
+    price: 16,
+    image: 'https://images.unsplash.com/photo-1775416175399-583984255d7d?auto=format&fit=crop&w=900&q=85',
+    description: 'Suculenta con flores de colores y hojas carnosas.'
   }
+
 ];
